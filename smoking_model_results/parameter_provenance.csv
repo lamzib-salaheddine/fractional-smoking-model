@@ -1,0 +1,13 @@
+parameter,value,unit,status,source,transformation
+mu,0.007736,year^-1,derived,"Jha et al. (2013), Fig. 2, p. 347; doi:10.1056/NEJMsa1211128",constant-hazard compression of sex-averaged never-smoker survival from age 25 to 80
+mu_d,0.013306,year^-1,derived,"Jha et al. (2013), Fig. 2, p. 347; doi:10.1056/NEJMsa1211128",current-smoker hazard minus never-smoker hazard
+gamma,0.256183,year^-1,derived,"Schwamm et al. (2023), Fig. 3; doi:10.1371/journal.pone.0284426",-log(1-0.226) from annual adult cessation probability
+delta,0.194799,year^-1,derived,"Schwamm et al. (2023), Fig. 3; doi:10.1371/journal.pone.0284426",-log(1-0.177) from annual adult former-smoker relapse probability
+S_ref,0.091,proportion,reported,"CDC/NCHS, 2025 NHIS Early Release",adult current-cigarette prevalence
+beta,0.198698,year^-1,derived,"Stanton et al. (2020), Table 1b; doi:10.1136/tobaccocontrol-2019-055573",2[-log(1-0.009)]/0.091 after setting 1/kappa=S_ref
+kappa,10.989011,proportion^-1,model convention,"CDC/NCHS, 2025 NHIS Early Release",half-saturation set to S_ref=0.091
+nu,1.0,year^-1,model convention,"Garcia-Rodriguez et al. (2013), pp. 481-483; doi:10.1001/jamapsychiatry.2013.300",one-year mean temporary-quitter residence motivated by the first-year relapse distinction
+sigma,0.0,1,structural choice,not identified,no direct Q_p split in the empirical baseline
+rho,0.0,year^-1,structural choice,not identified,omitted rather than presenting an uncalibrated social-relapse coefficient as empirical
+zeta,1.0,proportion^-1,irrelevant,not applicable,drops out when rho=0
+alpha,1.0,1,structural choice,not identified,no empirical fractional-order estimate is asserted
